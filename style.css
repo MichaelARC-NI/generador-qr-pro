@@ -1,0 +1,152 @@
+:root {
+    --primario: #25D366;
+    --primario-hover: #1da851;
+    --fondo: #f0f2f5;
+    --texto: #333333;
+    --tarjeta-bg: #ffffff;
+    --borde: #e0e0e0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contenedor {
+    background: var(--tarjeta-bg);
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h2 {
+    color: #111;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.controles {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+select, input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+select:focus, input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primario);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+.nota {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+button {
+    background-color: var(--primario);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: var(--primario-hover);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.resultado {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#contenedor-qr {
+    width: 220px;
+    height: 220px;
+    border: 2px dashed var(--borde);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fafafa;
+    overflow: hidden;
+}
+
+.placeholder-text {
+    color: #aaa;
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Clase clave para ocultar/mostrar elementos con JavaScript */
+.oculto {
+    display: none !important;
+}
+
+#btn-descargar {
+    background-color: #333;
+    width: 100%;
+}
+
+#btn-descargar:hover {
+    background-color: #111;
+}

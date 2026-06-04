@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador QR Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+</head>
+<body>
+
+    <main class="contenedor">
+        <header>
+            <h2>Generador QR Pro</h2>
+            <p>Crea códigos para enlaces o chats directos con mensajes predefinidos</p>
+        </header>
+
+        <section class="controles">
+            <label for="tipo-qr">1. ¿Qué deseas compartir?</label>
+            <select id="tipo-qr">
+                <option value="texto">Texto o Enlace web (URL)</option>
+                <option value="whatsapp">Mensaje de WhatsApp</option>
+                <option value="telegram">Chat de Telegram</option>
+            </select>
+
+            <div id="grupo-principal" class="grupo-input">
+                <label id="label-principal" for="input-principal">2. Ingresa el texto o enlace:</label>
+                <input type="text" id="input-principal" placeholder="Ej: https://tupagina.com o Hola mundo...">
+                <p class="nota" id="nota-ayuda">Pega aquí cualquier enlace o texto que quieras convertir.</p>
+            </div>
+
+            <div id="grupo-mensaje" class="grupo-input oculto">
+                <label for="input-mensaje">3. Mensaje predeterminado (Opcional):</label>
+                <textarea id="input-mensaje" placeholder="Ej: Hola, me interesa más información..."></textarea>
+                <p class="nota">Este texto aparecerá listo para enviarse al escanear el QR.</p>
+            </div>
+
+            <button id="btn-generar">Generar Código QR</button>
+        </section>
+
+        <section class="resultado">
+            <div id="contenedor-qr">
+                <span class="placeholder-text">Tu código aparecerá aquí</span>
+            </div>
+            <button id="btn-descargar" class="oculto">Descargar Imagen PNG</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
